@@ -67,5 +67,3 @@ Through this project, we aim to understand how Binary Search Trees work and how 
 **Language:** C++
 
 ---
-
-⭐ *Developed as part of the DSA Lab coursework to explore the practical application of fundamental data structures and algorithms.*
